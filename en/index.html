@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kevin Morales — QA Automation Engineer & Web Developer</title>
+  <meta name="description"
+    content="Kevin José Morales Dueñas — QA Automation Engineer (Playwright, Cypress) and Web Developer (React, Node.js, Shopify, WordPress). 7+ years in QA and development. Remote freelance projects. Barranquilla, Colombia.">
+  <link rel="alternate" hreflang="en" href="https://kjpride.github.io/en/">
+  <link rel="alternate" hreflang="es" href="https://kjpride.github.io/">
+  <meta name="author" content="Kevin José Morales Dueñas">
+  <!-- Open Graph para redes sociales (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:title" content="Kevin Morales — QA Automation Engineer & Web Developer">
+  <meta property="og:description"
+    content="QA Automation Engineer and Web Developer. Automated testing (Playwright, Cypress), front-end and back-end. Available for remote freelance work.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://kjpride.github.io/en/">
+  <meta property="og:image" content="https://kjpride.github.io/Foto.jpeg">
+  <meta property="og:image:alt" content="Kevin Morales">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kevin Morales — QA Automation Engineer & Web Developer">
+  <meta name="twitter:description"
+    content="QA Automation Engineer and Web Developer. Barranquilla, Colombia. Remote.">
+  <meta name="twitter:image" content="https://kjpride.github.io/Foto.jpeg">
+  <meta name="theme-color" content="#0a0e14">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%92%BB</text></svg>">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+  <!-- ================= NAV ================= -->
+  <nav>
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand"><span class="dot"></span>Kevin<span>.Morales</span></a>
+      <div class="nav-links" id="navLinks">
+        <a class="navlink" href="#about">About</a>
+        <a class="navlink" href="#experience">Experience</a>
+        <a class="navlink" href="#services">Services</a>
+        <a class="navlink" href="#projects">Projects</a>
+        <a class="navlink" href="#skills">Skills</a>
+        <a class="navlink" href="#certs">Certifications</a>
+        <a class="navlink" href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="icon-btn lang-btn" href="../" hreflang="es" title="Ver en español">ES</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle light/dark theme">
+          <svg id="iconMoon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <button class="btn-print" onclick="window.print()" title="Download / print as PDF">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 9V2h12v7" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          <span class="txt">Download CV</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Barranquilla, Colombia — Remote (UTC-5)</div>
+        <h1 class="name">Kevin <span class="last">Morales</span></h1>
+        <div class="role">&gt; QA Automation Engineer &amp; Web Developer<span class="cursor">_</span>
+        </div>
+        <p class="lead">
+          I help teams and businesses <strong>ship without breaking things</strong>: I build
+          <strong>automated test suites with Playwright</strong> wired into CI/CD, and I develop
+          <strong>websites, online stores, web apps and integrations</strong> (React, Node.js, PHP, Shopify,
+          WordPress). 7+ years in QA and development, <strong>800+ automated test cases</strong> and
+          <strong>30+ live sites and stores</strong>. Remote-ready.
+        </p>
+        <div class="socials">
+          <a class="social primary" href="https://www.linkedin.com/in/kmorales29-sp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67V18h2.67V9.5zM7 6.02a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18v-4.67c0-2.5-1.34-3.66-3.12-3.66-1.44 0-2.08.79-2.44 1.35V9.5h-2.67V18h2.67v-4.42c0-.24.02-.47.09-.64.19-.47.61-.95 1.33-.95.94 0 1.31.71 1.31 1.76V18h2.66z" />
+            </svg>
+            LinkedIn
+          </a>
+          <a class="social" href="https://github.com/Kjpride" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z" />
+            </svg>
+            GitHub
+          </a>
+          <a class="social" href="https://github.com/trascendente001" target="_blank" rel="noopener"
+            title="Projects built at Trascendente">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+            Projects
+          </a>
+          <a class="social" href="https://www.instagram.com/kvin_moralesd/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none" />
+            </svg>
+            Instagram
+          </a>
+          <a class="social" href="https://web.facebook.com/hebimorales" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z" />
+            </svg>
+            Facebook
+          </a>
+          <a class="social" href="https://wa.me/573015998663" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12 2a10 10 0 0 0-8.6 15.06L2 22l5.06-1.33A10 10 0 1 0 12 2z" />
+            </svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="photo-wrap">
+        <div class="photo-glow"></div>
+        <div class="photo-frame">
+                    <img src="../Foto.jpeg" alt="Kevin Morales — QA Automation Engineer and Web Developer"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="photo-ph">
+            <div class="initials">KM</div>
+          </div>
+        </div>
+        <div class="photo-badge"><b>●</b> Available for freelance projects</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="reveal">
+      <div class="sec-head">
+        <div class="sec-tag">// 01</div>
+        <h2 class="sec-title">About me</h2>
+        <hr class="divider">
+      </div>
+      <p class="about-text">
+        I'm <strong>Kevin José Morales Dueñas</strong>, a software quality engineer and web developer with
+        <strong>7+ years of experience</strong> combining QA and development. My work ranges from
+        <strong>test automation</strong> with Playwright, Cypress and Selenium to building
+        <strong>front-end and back-end</strong> applications deployed to production. I'm currently migrating
+        test suites to <strong>Playwright</strong> and using <strong>AI-assisted development (Claude)</strong>
+        to deliver faster without cutting corners on quality. I trained in the <strong>Misión TIC 2022</strong>
+        program (Colombian Ministry of ICT) and hold a web programming certification from the
+        <strong>University of Antioquia</strong>. I work with agile methodologies (Scrum, Product Owner, OKRs) and
+        care about shipping software that is reliable and easy to maintain.
+      </p>
+      <div class="highlights">
+        <span class="pill">QA Automation</span>
+        <span class="pill">Full-Stack Web</span>
+        <span class="pill">Agile / Scrum</span>
+        <span class="pill">Remote-ready</span>
+        <span class="pill">Quality Control</span>
+      </div>
+
+      <div class="stats stats--about">
+        <div class="stat">
+          <div class="n">7+</div>
+          <div class="l">years in QA &amp; dev</div>
+        </div>
+        <div class="stat">
+          <div class="n">800+</div>
+          <div class="l">automated test cases</div>
+        </div>
+        <div class="stat">
+          <div class="n">2,000+</div>
+          <div class="l">bugs reported</div>
+        </div>
+        <div class="stat">
+          <div class="n">30+</div>
+          <div class="l">live sites &amp; stores</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="reveal">
+      <div class="sec-head">
+        <div class="sec-tag">// 02</div>
+        <h2 class="sec-title">Professional experience</h2>
+        <hr class="divider">
+      </div>
+
+      <div class="timeline">
+        <!-- Trascendente -->
+        <div class="job current">
+          <div class="job-card">
+            <div class="job-top">
+              <div class="job-role">Web Developer</div>
+              <div class="job-when">Jan 2025 — Present</div>
+            </div>
+            <div class="job-co">Trascendente <span class="tag-live">● In production</span></div>
+            <ul>
+              <li>Built <strong>30+ websites and online stores</strong> for clients in Chile and Colombia
+                (iConcreta, Alef Medical, Carnes Metropolitan, MTE, Coinsek, MOVI, Borde Costero…), combining
+                <strong>Shopify (Liquid)</strong>, <strong>WordPress</strong> and custom HTML/CSS/PHP/JS sites — all
+                <strong>live in production</strong>.</li>
+              <li>Designed and built the <strong>entire Trascendente website</strong> and am
+                <strong>migrating existing stores to Shopify</strong>.</li>
+              <li>Designed a <strong>reusable component architecture</strong> (<em>partials</em>) and working PHP
+                contact forms.</li>
+              <li>Set up <strong>automated deployment (CI/CD)</strong> with GitHub Actions, publishing to servers via
+                cPanel and <code>.htaccess</code>.</li>
+              <li>Built <strong>in-house products</strong>: a <strong>Shopify + Uber Direct</strong> delivery
+                integration app and an <strong>automated blog generation</strong> tool for WordPress.</li>
+              <li>Version control with <strong>Git/GitHub</strong> and continuous improvement cycles.</li>
+            </ul>
+            <div class="stack">
+              <span>Shopify</span><span>Liquid</span><span>WordPress</span><span>HTML</span><span>CSS</span><span>PHP</span><span>JavaScript</span><span>Git/GitHub</span><span>CI/CD</span><span>cPanel</span>
+            </div>
+            <a class="repo-link" href="https://github.com/trascendente001" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+                <path
+                  d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z" />
+              </svg>
+              View repositories on GitHub →
+            </a>
+          </div>
+        </div>
+
+        <!-- Facture -->
+        <div class="job current">
+          <div class="job-card">
+            <div class="job-top">
+              <div class="job-role">Senior Software Quality Engineer · Test Automation</div>
+              <div class="job-when">May 2021 — Present</div>
+            </div>
+            <div class="job-co">Facture S.A.S <span class="tag-live blue">● Main role</span></div>
+            <ul>
+              <li><strong>Automated 800+ test cases</strong> and end-to-end workflows for web platforms.</li>
+              <li>Modernizing the automation suite by adopting <strong>Playwright</strong> for faster, more stable E2E
+                tests, using <strong>AI (Claude)</strong> to speed up script development.</li>
+              <li>Designed and ran <strong>targeted tests</strong> to find defects and propose fixes: <strong>2,000+ bugs
+                reported</strong> throughout my career.</li>
+              <li>Worked directly with the <strong>development team</strong> to fix platform bugs.</li>
+              <li>Maintained <strong>databases</strong> and functional and technical documentation.</li>
+              <li>Contributed to <strong>web development</strong> and quality assurance across the whole lifecycle.</li>
+            </ul>
+            <div class="stack">
+              <span>Playwright</span><span>Cypress</span><span>Selenium</span><span>JMeter</span><span>Postman</span><span>Java</span><span>SQL</span><span>Jenkins</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scruby -->
+        <div class="job">
+          <div class="job-card">
+            <div class="job-top">
+              <div class="job-role">Manual QA Tester · Software Development</div>
+              <div class="job-when">Aug 2019 — Dec 2020</div>
+            </div>
+            <div class="job-co">Scruby — Inversiones ZAY S.A.S</div>
+            <ul>
+              <li>Took part in <strong>every project stage</strong>, from design and development to testing.</li>
+              <li>Maintained and <strong>optimized existing applications</strong>.</li>
+              <li>Ran <strong>test procedures</strong> and proposed fixes for defects.</li>
+            </ul>
+            <div class="stack"><span>Manual testing</span><span>QA</span><span>SQL</span></div>
+          </div>
+        </div>
+
+        <!-- Típicas -->
+        <div class="job">
+          <div class="job-card">
+            <div class="job-top">
+              <div class="job-role">IT Technician · Software Development</div>
+              <div class="job-when">Aug 2015 — Sep 2017</div>
+            </div>
+            <div class="job-co">Típicas Alimentos Criollos S.A</div>
+            <ul>
+              <li><strong>Hardware and network setup</strong>, and end-user support.</li>
+              <li>Developed <strong>business applications</strong> and maintained existing ones.</li>
+              <li>Ran test procedures and proposed solutions.</li>
+            </ul>
+            <div class="stack"><span>IT Support</span><span>Networking</span><span>Development</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="reveal">
+      <div class="sec-head">
+        <div class="sec-tag">// 03</div>
+        <h2 class="sec-title">Freelance services</h2>
+        <hr class="divider">
+      </div>
+      <div class="proj-grid">
+        <div class="proj svc">
+          <div class="pj-icon">🧪</div>
+          <div class="top"><span class="pj-name">Playwright test suite</span></div>
+          <div class="pj-desc">I automate your app's critical flows (login, checkout, forms) and run them on every
+            deploy with GitHub Actions. Includes reports and documentation for your team.</div>
+          <div class="pj-price">From <b>USD 600</b> · project</div>
+        </div>
+        <div class="proj svc">
+          <div class="pj-icon">🔍</div>
+          <div class="top"><span class="pj-name">Hourly QA</span></div>
+          <div class="pj-desc">Manual and exploratory testing, pre-release regression, API testing with Postman,
+            and clear, reproducible bug reports in Jira.</div>
+          <div class="pj-price">From <b>USD 20 / hour</b></div>
+        </div>
+        <div class="proj svc">
+          <div class="pj-icon">💻</div>
+          <div class="top"><span class="pj-name">Custom web development</span></div>
+          <div class="pj-desc">Corporate sites, landing pages and web apps with React, Node.js or PHP: fast,
+            responsive and with automated deployment.</div>
+          <div class="pj-price">From <b>USD 400</b> · project</div>
+        </div>
+        <div class="proj svc">
+          <div class="pj-icon">🛍️</div>
+          <div class="top"><span class="pj-name">E-commerce: Shopify &amp; WordPress</span></div>
+          <div class="pj-desc">Online stores and custom themes, Liquid sections, speed improvements and bug fixes
+            for your store.</div>
+          <div class="pj-price">From <b>USD 25 / hour</b></div>
+        </div>
+        <div class="proj svc">
+          <div class="pj-icon">🔌</div>
+          <div class="top"><span class="pj-name">Integrations &amp; APIs</span></div>
+          <div class="pj-desc">I connect your site or store to external services (shipping, payments, ERP, REST
+            APIs), like my Shopify + Uber Direct integration.</div>
+          <div class="pj-price">From <b>USD 800</b> · project</div>
+        </div>
+      </div>
+      <p class="svc-cta">Have a project? <a href="#contact">Get in touch</a> and I'll reply within 24 hours with a
+        proposal.</p>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="reveal">
+      <div class="sec-head">
+        <div class="sec-tag">// 04</div>
+        <h2 class="sec-title">Featured projects</h2>
+        <hr class="divider">
+      </div>
+
+      <div class="proj-label">Client projects · in production</div>
+      <div class="proj-grid">
+        <a class="proj proj-link" href="https://trascendente.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">Trascendente</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🚀</div>
+          <div class="pj-desc">The agency's full website: design, development, reusable components and automated deployment.</div>
+          <div class="pj-tags"><span>HTML</span><span>CSS</span><span>PHP</span><span>JS</span><span>CI/CD</span></div>
+          <div class="pj-url">trascendente.cl ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://iconcreta.com" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">iConcreta</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🏢</div>
+          <div class="pj-desc">Website for a real-estate management and AI-powered CRM platform.</div>
+          <div class="pj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="pj-url">iconcreta.com ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://carnesmetropolitan.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">Carnes Metropolitan</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🥩</div>
+          <div class="pj-desc">Online store with a custom Shopify theme built for the brand.</div>
+          <div class="pj-tags"><span>Shopify</span><span>Liquid</span><span>JS</span></div>
+          <div class="pj-url">carnesmetropolitan.cl ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://mtedj.com" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">MTE</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🎧</div>
+          <div class="pj-desc">Online store for professional audio equipment in Colombia.</div>
+          <div class="pj-tags"><span>Shopify</span><span>Liquid</span></div>
+          <div class="pj-url">mtedj.com ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://alefmedical.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">Alef Medical</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🩺</div>
+          <div class="pj-desc">Website for medical mobility aids and wellness products.</div>
+          <div class="pj-tags"><span>HTML</span><span>CSS</span><span>PHP</span><span>JS</span></div>
+          <div class="pj-url">alefmedical.cl ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://coinsek.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">Coinsek</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🏷️</div>
+          <div class="pj-desc">Catalog of labels, thermal printers and packaging with nationwide shipping in Chile.</div>
+          <div class="pj-tags"><span>HTML</span><span>CSS</span><span>PHP</span><span>JS</span></div>
+          <div class="pj-url">coinsek.cl ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://borde-costero.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">Borde Costero</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🌊</div>
+          <div class="pj-desc">Corporate site for maritime and aquaculture concession specialists.</div>
+          <div class="pj-tags"><span>WordPress</span><span>PHP</span></div>
+          <div class="pj-url">borde-costero.cl ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://movi.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">MOVI</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🍷</div>
+          <div class="pj-desc">Website for Chile's Independent Winemakers Movement.</div>
+          <div class="pj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="pj-url">movi.cl ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://clinicasantiago.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">Clínica Santiago</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🦷</div>
+          <div class="pj-desc">Website for a dental clinic in downtown Santiago.</div>
+          <div class="pj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="pj-url">clinicasantiago.cl ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://museoperuano.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">Museo Peruano</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🍽️</div>
+          <div class="pj-desc">Website for a Peruvian cuisine restaurant.</div>
+          <div class="pj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="pj-url">museoperuano.cl ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://vulcanizaciondonelias.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">Vulcanización Don Elías</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">🛞</div>
+          <div class="pj-desc">Website for a 24/7 tire and roadside rescue service in Santiago.</div>
+          <div class="pj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="pj-url">vulcanizaciondonelias.cl ↗</div>
+        </a>
+        <a class="proj proj-link" href="https://aereo.cl" target="_blank" rel="noopener">
+          <div class="top"><span class="pj-name">AÉREO</span><span class="pj-type live">● Live</span></div>
+          <div class="pj-icon">✈️</div>
+          <div class="pj-desc">Website for drone pilot courses, consulting and services.</div>
+          <div class="pj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="pj-url">aereo.cl ↗</div>
+        </a>
+      </div>
+      <div class="more-sites"><span class="more-label">More live sites:</span><a href="https://fuywines.com" target="_blank" rel="noopener">fuywines.com</a><a href="https://mapulahualchile.cl" target="_blank" rel="noopener">mapulahualchile.cl</a><a href="https://sindicato2cbrs.cl" target="_blank" rel="noopener">sindicato2cbrs.cl</a><a href="https://caballerosierra.com" target="_blank" rel="noopener">caballerosierra.com</a><a href="https://caletacondorchile.cl" target="_blank" rel="noopener">caletacondorchile.cl</a><a href="https://carneshualane.cl" target="_blank" rel="noopener">carneshualane.cl</a><a href="https://colortest.cl" target="_blank" rel="noopener">colortest.cl</a><a href="https://jianasiahk.com" target="_blank" rel="noopener">jianasiahk.com</a><a href="https://lisant.cl" target="_blank" rel="noopener">lisant.cl</a><a href="https://medicosadomicilio24.cl" target="_blank" rel="noopener">medicosadomicilio24.cl</a><a href="https://restaurantjora.cl" target="_blank" rel="noopener">restaurantjora.cl</a><a href="https://sitracar.cl" target="_blank" rel="noopener">sitracar.cl</a><a href="https://kusinadelinka.cl" target="_blank" rel="noopener">kusinadelinka.cl</a></div>
+
+      <div class="proj-label own">In-house products &amp; ongoing work</div>
+      <div class="proj-grid">
+        <div class="proj">
+          <div class="top"><span class="pj-name">Shopify + Uber Direct</span><span class="pj-type">Own app</span></div>
+          <div class="pj-icon">🚚</div>
+          <div class="pj-desc">Integration app that connects Shopify stores to the Uber Direct delivery service.</div>
+          <div class="pj-tags"><span>Shopify API</span><span>Uber Direct</span><span>JS</span></div>
+        </div>
+        <div class="proj">
+          <div class="top"><span class="pj-name">Publisher Blogs</span><span class="pj-type">Internal tool</span></div>
+          <div class="pj-icon">📝</div>
+          <div class="pj-desc">Internal Trascendente tool that automatically generates WordPress blog posts.</div>
+          <div class="pj-tags"><span>WordPress</span><span>PHP</span><span>Automation</span></div>
+        </div>
+        <div class="proj">
+          <div class="top"><span class="pj-name">Shopify migrations</span><span class="pj-type">In progress</span></div>
+          <div class="pj-icon">🔄</div>
+          <div class="pj-desc">Migrating existing stores to Shopify: catalog, themes and setup, ready to hand over to the client.</div>
+          <div class="pj-tags"><span>Shopify</span><span>Liquid</span><span>Migration</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="reveal">
+      <div class="sec-head">
+        <div class="sec-tag">// 05</div>
+        <h2 class="sec-title">Technical skills</h2>
+        <hr class="divider">
+      </div>
+      <div class="skills-grid">
+        <div class="skill-cat">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2">
+              <path d="M9 11l3 3L22 4" />
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+            </svg> QA &amp; Testing</h3>
+          <div class="chips">
+            <span class="chip">Playwright</span><span class="chip">Cypress</span><span class="chip">Selenium</span><span
+              class="chip">JMeter</span>
+            <span class="chip">Postman</span><span class="chip">E2E Automation</span><span class="chip">Manual testing</span>
+            <span class="chip">Java testing</span><span class="chip">Quality control</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg> Front-end</h3>
+          <div class="chips">
+            <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+            <span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Angular</span>
+            <span class="chip">Shopify</span><span class="chip">Liquid</span><span class="chip">WordPress</span><span
+              class="chip">Figma</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+              <path d="M3 12a9 3 0 0 0 18 0" />
+            </svg> Back-end &amp; Data</h3>
+          <div class="chips">
+            <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Node.js</span>
+            <span class="chip">Python</span><span class="chip">.NET</span><span class="chip">PHP</span>
+            <span class="chip">SQL</span><span class="chip">Databases</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2">
+              <path
+                d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8" />
+            </svg> Tools &amp; Methodologies</h3>
+          <div class="chips">
+            <span class="chip">Git / GitHub</span><span class="chip">GitHub Actions</span><span
+              class="chip">Jenkins</span>
+            <span class="chip">DevOps</span><span class="chip">Jira</span><span class="chip">VS Code</span>
+            <span class="chip">AI-assisted dev (Claude)</span><span class="chip">Scrum</span><span
+              class="chip">Product Owner</span><span class="chip">OKRs</span><span class="chip">Office</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <section id="certs" class="reveal">
+      <div class="sec-head">
+        <div class="sec-tag">// 06</div>
+        <h2 class="sec-title">Education &amp; certifications</h2>
+        <hr class="divider">
+      </div>
+
+      <div class="cert-featured">
+        <div class="cert-star">
+          <div class="badge">🎓</div>
+          <div class="h">Misión TIC 2022</div>
+          <div class="m">Colombian Ministry of ICT + Universidad Pontificia Bolivariana · Programming skills (cycles 1–3)
+            with a focus on web applications</div>
+          <span class="hours">2021</span>
+        </div>
+        <div class="cert-star">
+          <div class="badge">🏛️</div>
+          <div class="h">Web Programming — University of Antioquia</div>
+          <div class="m">School of Engineering · EnganchaTIC 2.0 certification program (Expo Ingeniería 2023).
+            Skills: <b>React front-end</b>, <b>Spring Boot back-end</b>, <b>Node.js</b> server, version control with
+            <b>Git and GitHub</b>, and web development with <b>JavaScript, CSS and HTML</b>.</div>
+          <span class="hours">Dec 2023</span>
+        </div>
+        <div class="cert-star">
+          <div class="badge">📜</div>
+          <div class="h">Agile Methodologies</div>
+          <div class="m">CertiProf Professional Knowledge · Applied knowledge of agile methodologies</div>
+          <span class="hours">2022</span>
+        </div>
+      </div>
+
+      <div class="cert-groups">
+        <div class="cert-group">
+          <h3>▹ Testing &amp; QA — Platzi</h3>
+          <ul>
+            <li><b>UI Test Automation with Cypress</b></li>
+            <li><b>Backend Test Automation with Cypress</b></li>
+            <li><b>Advanced Cypress</b> and <b>End-to-End Testing with Cypress</b></li>
+            <li><b>Introduction to Test Automation</b></li>
+            <li><b>Introduction to Selenium with Python</b></li>
+            <li><b>Testing in Java</b> · <b>Software Testing Fundamentals</b></li>
+          </ul>
+        </div>
+        <div class="cert-group">
+          <h3>▹ Development &amp; Data — Platzi</h3>
+          <ul>
+            <li><b>JavaScript Basics</b> · <b>HTML &amp; CSS</b></li>
+            <li><b>Angular: Unit Testing for Routes</b></li>
+            <li><b>Software Engineering Fundamentals</b></li>
+            <li><b>Practical SQL</b> · <b>Database Fundamentals</b></li>
+            <li><b>Jenkins Basics</b></li>
+          </ul>
+        </div>
+        <div class="cert-group">
+          <h3>▹ Agile &amp; Management — Platzi</h3>
+          <ul>
+            <li><b>Scrum Master</b> <span class="src">15h</span> · <b>Professional Scrum</b></li>
+            <li><b>Product Owner</b> <span class="src">9h</span> · <b>Product Owner Fundamentals</b> <span
+                class="src">9h</span></li>
+            <li><b>OKRs para Managers</b> <span class="src">13h</span></li>
+            <li><b>User Stories in Scrum</b></li>
+            <li><b>Practical Project Management</b> · <b>Productivity for Startups</b></li>
+          </ul>
+        </div>
+        <div class="cert-group">
+          <h3>▹ Professional skills — Coursera</h3>
+          <ul>
+            <li><b>Workplace Communication</b> <span class="src">UNAM · 11h</span></li>
+            <li><b>Negotiation and Presentations</b> <span class="src">Tec de Monterrey</span></li>
+            <li><b>Business Writing</b> <span class="src">U. de Palermo</span></li>
+            <li><b>English — B2 level</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="reveal">
+      <div class="contact-card">
+        <div class="sec-tag sec-tag--tight">// 07</div>
+        <h2>Let's work together</h2>
+        <p>Available for remote freelance projects in QA automation and web development. I reply within 24 hours.</p>
+        <div class="contact-btns">
+          <a class="cbtn" href="mailto:kevinjosemorales1@hotmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-10 6L2 7" />
+            </svg>
+            kevinjosemorales1@hotmail.com
+          </a>
+          <a class="cbtn wa" href="https://wa.me/573015998663" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12 2a10 10 0 0 0-8.6 15.06L2 22l5.06-1.33A10 10 0 1 0 12 2z" />
+            </svg>
+            +57 301 599 8663
+          </a>
+          <a class="cbtn" href="https://www.linkedin.com/in/kmorales29-sp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67V18h2.67V9.5zM7 6.02a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.34 18v-4.67c0-2.5-1.34-3.66-3.12-3.66-1.44 0-2.08.79-2.44 1.35V9.5h-2.67V18h2.67v-4.42c0-.24.02-.47.09-.64.19-.47.61-.95 1.33-.95.94 0 1.31.71 1.31 1.76V18h2.66z" />
+            </svg>
+            LinkedIn
+          </a>
+          <a class="cbtn" href="https://github.com/Kjpride" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z" />
+            </svg>
+            GitHub
+          </a>
+          <a class="cbtn" href="https://www.instagram.com/kvin_moralesd/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none" />
+            </svg>
+            Instagram
+          </a>
+          <a class="cbtn" href="https://web.facebook.com/hebimorales" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z" />
+            </svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      Kevin José Morales Dueñas · Barranquilla, Colombia · <span class="noprint">Built with HTML, CSS &amp; ☕</span>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+
+</html>

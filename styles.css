@@ -1438,3 +1438,20 @@ footer a:hover {
 
 /* El placeholder de la foto se oculta por defecto y solo aparece si la imagen falla */
 .photo-ph { display: none; }
+
+/* ---- Services & language switch ---- */
+.lang-btn { font-weight: 700; font-size: 12px; text-decoration: none; letter-spacing: .5px; }
+.proj.svc .pj-icon { margin-bottom: 10px; }
+.pj-price { margin-top: auto; padding-top: 14px; font-size: 14px; color: var(--accent); }
+.pj-price b { font-size: 16px; }
+.svc-cta { margin-top: 22px; text-align: center; }
+.svc-cta a { color: var(--accent); font-weight: 600; }
+.nav-links a.navlink { white-space: nowrap; }
+@media screen and (min-width: 861px) and (max-width: 1440px) { .nav-links a.navlink { font-size: 12.5px; padding-left: 9px; padding-right: 9px; } }
+a.proj-link { color: inherit; text-decoration: none; }
+.pj-url { font-family: var(--mono); font-size: 11.5px; color: var(--accent); }
+.more-sites { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 18px 0 34px; }
+.more-sites .more-label { font-size: 13px; color: var(--muted); margin-right: 4px; }
+.more-sites a { font-family: var(--mono); font-size: 11.5px; padding: 4px 10px; border-radius: 20px; background: var(--chip); border: 1px solid var(--border); color: var(--muted); text-decoration: none; }
+.more-sites a:hover { color: var(--accent); border-color: var(--accent); }
+@media print { .pj-url, .more-sites a { color: #000; } }
